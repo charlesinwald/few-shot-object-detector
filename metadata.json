@@ -1,0 +1,7 @@
+{
+  "name": "Few-Shot Object Detector",
+  "description": "Train a custom AI object detector in seconds, or use general detection on images and video.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
